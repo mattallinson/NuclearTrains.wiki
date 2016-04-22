@@ -9,12 +9,12 @@ Note: the information on this page is displayed as the following:
 ***
 
 ##Contents
-* [Sellafield Sidings](#Sellafield-Sidings)
-* [Depots](#Sidings-that-run-to-Sellafield)
-* [Power Plants](#Power-Plants)
- * [Routes run Direct to Sellafield](#Run-direct-to-Sellafield)
- * [Run Via Crewe](#Run-to-CREWSYC)
- * [Run Via Carlise](Run-to-KGMRDRS) 
+* [Sellafield Sidings](#sellafield-sidings)
+* [Depots](#sidings-that-run-to-sellafield)
+* [Power Plants](#power-plants)
+ * [Routes run Direct to Sellafield](#run-direct-to-sellafield)
+ * [Run Via Crewe](#run-to-crewsyc)
+ * [Run Via Carlise](#run-to-kgmrdrs) 
 * [Potential errors](#potential-sources-of-errors) 
 
 ***
