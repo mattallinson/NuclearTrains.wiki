@@ -24,5 +24,22 @@ Please note the inconsistencies between presentation of acronyms (e.g BNF, B.N.F
 * Carlisle Kingmoor Sdg(Drs)
  * KGMRDRS
 
+* Carlise N.Y -- **note this appears to be a general purpose freight yard. Do not assume any trains from here are nuclear**
+ * XKY
+
 ##Power Stations
 ###Run direct to Sellafield
+
+* Barrow Marine Terminal _or_ Barrow Ramsden Dock (nuclear submarines?)
+ * BAROWRD
+
+* Seaton-o-t British Energy (Hartlepool Nuclear Power Station)
+ * SETNCEG
+
+* Torness Power Station 
+ * TORNESS
+
+* Heysham Harbour P.S.
+ * HEYMCEG
+
+
